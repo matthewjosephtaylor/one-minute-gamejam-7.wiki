@@ -15,3 +15,4 @@ Will use zustand as an interface between UI and 'engine'
 MJT will add placeholder buttons for towers to make his life easier.
 - dnd and/or select and place for tower placement
 
+- bubble stickiness is a bug, but perhaps look into bubble-bubble stickiness as an intentional feature
