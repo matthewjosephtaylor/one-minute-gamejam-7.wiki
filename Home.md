@@ -5,7 +5,7 @@ A place for things that need a place to be captured.
 - [x] Remove Bubble Negative score when reaching top
 - [x] Move "top" ( bubble despawn ) to offscreen and don't do pop noise
 - [x] Bubble Pop turns bubble into small group ( circle ) of micro bubble particles ( which aren't popible just go to top )
-- [ ] Bubbles wiggle as they go up and have slightly stronger pull towards top
+- [ ] Bubbles wiggle as they go up and have slightly stronger pull towards top (half done, stronger pull but no wiggle yet)
 - [x] decrease tower size by 25%
 - [ ] Adjust hitboxes of Towers so they fit graphics
 - [x] Cooldown of Clam Slower
