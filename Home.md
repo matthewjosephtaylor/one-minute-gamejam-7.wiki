@@ -20,7 +20,7 @@
 - [x] Cooldown of Clam Slower
 - ~~If bubble touches clam ( does not pop )~~ (already shouldn't be doing that)
 - [x] Pearls should fire faster and possibly disappear after 1 second
-- [ ] Spike Nova should start small and grow fast ( as if they are firing spikes ) and start almost inside urchin ( cooldown longer )
+- [x] Spike Nova should start small and grow fast ( as if they are firing spikes ) and start almost inside urchin ( cooldown longer )
 - [ ] Starting Money 250 (setting this in generalState didn't work?)
 - [x] double all tower prices
 - [x] Pegs seem a bit dark/hard to see
