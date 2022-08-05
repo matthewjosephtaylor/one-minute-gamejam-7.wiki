@@ -17,7 +17,7 @@ A place for things that need a place to be captured.
 - [ ] Credits screen
 
 ## Make Betters
-- Pegs seem a bit dark/hard to see
+- [ ] Pegs seem a bit dark/hard to see
 
 
 ## Random
