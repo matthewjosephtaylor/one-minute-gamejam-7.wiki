@@ -1,6 +1,6 @@
 ## TODO
-- [ ] Credits screen
-- [ ] itch.io page
+
+- [X] itch.io page
 
 
 ## Bugs
@@ -24,7 +24,7 @@
 - [ ] Starting Money 250 (setting this in generalState didn't work?)
 - [x] double all tower prices
 - [ ] Pegs seem a bit dark/hard to see
-
+- [ ] Credits screen
 
 
 ## Random
