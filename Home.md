@@ -14,6 +14,7 @@ A place for things that need a place to be captured.
 - Spike Nova should start small and grow fast ( as if they are firing spikes ) and start almost inside urchin ( cooldown longer )
 - Starting Money 250
 - double all tower prices
+- Credits screen
 
 ## Make Betters
 - Pegs seem a bit dark/hard to see
