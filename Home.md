@@ -1,6 +1,10 @@
 A place for things that need a place to be captured.
 
 ## TODO
+- [ ] Credits screen
+- [ ] itch.io page
+
+## Polish
 - [x] Bubbles give Score + 10 per bubble
 - [x] Remove Bubble Negative score when reaching top
 - [x] Move "top" ( bubble despawn ) to offscreen and don't do pop noise
@@ -14,8 +18,6 @@ A place for things that need a place to be captured.
 - [ ] Spike Nova should start small and grow fast ( as if they are firing spikes ) and start almost inside urchin ( cooldown longer )
 - [ ] Starting Money 250 (setting this in generalState didn't work?)
 - [x] double all tower prices
-- [ ] Credits screen
-- [ ] itch.io page
 
 ## Make Betters
 - [ ] Pegs seem a bit dark/hard to see
