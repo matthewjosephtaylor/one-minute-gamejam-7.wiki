@@ -25,6 +25,7 @@
 - [x] double all tower prices
 - [x] Pegs seem a bit dark/hard to see
 - [ ] Credits screen
+- [ ] make the bubbles initial speed full speed instead of starting from not moving
 
 
 ## Random
