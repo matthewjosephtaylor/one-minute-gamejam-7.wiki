@@ -15,6 +15,7 @@ A place for things that need a place to be captured.
 - [ ] Starting Money 250 (setting this in generalState didn't work?)
 - [x] double all tower prices
 - [ ] Credits screen
+- [ ] itch.io page
 
 ## Make Betters
 - [ ] Pegs seem a bit dark/hard to see
