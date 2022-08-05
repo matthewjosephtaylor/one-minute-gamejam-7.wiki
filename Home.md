@@ -1,10 +1,6 @@
 A place for things that need a place to be captured.
 
-A nice person on the discord (Wafflegasm)created a placard for the OMGJ entries
-
-![](https://cdn.discordapp.com/attachments/892794946040508516/1003371562931593246/OMG_Splash_Screen.png)
-
-TODO
+## TODO
 - Bubbles give Score + 10 per bubble
 - Remove Bubble Negative score when reaching top
 - Move "top" ( bubble despawn ) to offscreen and don't do pop noise
@@ -18,3 +14,12 @@ TODO
 - Spike Nova should start small and grow fast ( as if they are firing spikes ) and start almost inside urchin ( cooldown longer )
 - Starting Money 250
 - double all tower prices
+
+## Make Betters
+- Pegs seem a bit dark/hard to see
+
+
+
+A nice person on the discord (Wafflegasm)created a placard for the OMGJ entries
+
+![](https://cdn.discordapp.com/attachments/892794946040508516/1003371562931593246/OMG_Splash_Screen.png)
