@@ -27,6 +27,7 @@
 - [x] Pegs seem a bit dark/hard to see
 - [ ] Credits screen
 - [ ] make the bubbles initial speed full speed instead of starting from not moving
+- [ ] scoring feedback: numbers pop up over bubbles (perhaps floating off towards the respective UI elements)
 
 
 ## Random
