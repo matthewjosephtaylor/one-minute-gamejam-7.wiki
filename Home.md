@@ -8,7 +8,7 @@
 - [ ] Bubbles not rendered correctly on firefix and safari
 - [x] Clicking canvas 'selects' it and draws border around it
 - [ ] Music dies after a while
-
+- [ ] money, points UI icons not showing on itch
 
 ## Polish
 - [x] Bubbles give Score + 10 per bubble
@@ -28,6 +28,7 @@
 - [ ] Credits screen
 - [ ] make the bubbles initial speed full speed instead of starting from not moving
 - [ ] scoring feedback: numbers pop up over bubbles (perhaps floating off towards the respective UI elements)
+
 
 
 ## Random
