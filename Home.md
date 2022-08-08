@@ -28,7 +28,13 @@
 - [ ] Credits screen
 - [ ] make the bubbles initial speed full speed instead of starting from not moving
 - [ ] scoring feedback: numbers pop up over bubbles (perhaps floating off towards the respective UI elements)
-
+- [ ] Update all UI / Freshen up UI. 
+- [ ] Better Animations for towers attack
+- [ ] Idle animations for towers
+- [ ] Optimize assets for better loading ( webp maybe? )
+- [ ] Users have to enter Name to play ( used for high scores )
+- [ ] High Score submission stored in database
+- [ ] Add submit feedback to get feedback
 
 
 ## Random
