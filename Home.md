@@ -35,6 +35,7 @@
 - [ ] Users have to enter Name to play ( used for high scores )
 - [ ] High Score submission stored in database
 - [ ] Add submit feedback to get feedback
+- [ ] Use github pages to host game
 
 
 ## Random
